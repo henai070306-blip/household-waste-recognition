@@ -1,0 +1,292 @@
+{
+ "trashnet->realwaste": {
+  "src": "trashnet",
+  "tgt": "realwaste",
+  "n_train_src": 1765,
+  "n_train_tgt": 2509,
+  "n_test_tgt": 538,
+  "n_val_src": 382,
+  "pca": 256,
+  "mmd_pca_k": 128,
+  "mmd_feat_k": 512,
+  "pseudo_n": 100,
+  "pseudo_thr": 0.5,
+  "pseudo_rounds": 1,
+  "methods": {
+   "baseline": {
+    "C": 0.001,
+    "val_acc": 0.8848,
+    "accuracy": 0.4071,
+    "macro_f1": 0.3527,
+    "per_class_recall": {
+     "cardboard": 0.6232,
+     "glass": 0.1905,
+     "metal": 0.7479,
+     "paper": 0.4267,
+     "plastic": 0.3043,
+     "trash": 0.0135
+    }
+   },
+   "target_zscore": {
+    "C": 0.001,
+    "val_acc": 0.8848,
+    "accuracy": 0.4126,
+    "macro_f1": 0.3549,
+    "per_class_recall": {
+     "cardboard": 0.2319,
+     "glass": 0.3175,
+     "metal": 0.5378,
+     "paper": 0.64,
+     "plastic": 0.5217,
+     "trash": 0.027
+    }
+   },
+   "pca": {
+    "C": 0.1,
+    "val_acc": 0.8325,
+    "accuracy": 0.3587,
+    "macro_f1": 0.3102,
+    "per_class_recall": {
+     "cardboard": 0.2029,
+     "glass": 0.3651,
+     "metal": 0.4874,
+     "paper": 0.5333,
+     "plastic": 0.413,
+     "trash": 0.0135
+    }
+   },
+   "coral": {
+    "C": 0.001,
+    "val_acc": 0.8272,
+    "accuracy": 0.3197,
+    "macro_f1": 0.2886,
+    "per_class_recall": {
+     "cardboard": 0.2464,
+     "glass": 0.381,
+     "metal": 0.395,
+     "paper": 0.4133,
+     "plastic": 0.3623,
+     "trash": 0.0405
+    }
+   },
+   "mmd_pca": {
+    "C": 0.1,
+    "val_acc": 0.5759,
+    "accuracy": 0.1301,
+    "macro_f1": 0.1101,
+    "per_class_recall": {
+     "cardboard": 0.058,
+     "glass": 0.127,
+     "metal": 0.1681,
+     "paper": 0.2,
+     "plastic": 0.1667,
+     "trash": 0.0
+    }
+   },
+   "mmd_feat": {
+    "C": 0.01,
+    "val_acc": 0.8351,
+    "accuracy": 0.4126,
+    "macro_f1": 0.3615,
+    "per_class_recall": {
+     "cardboard": 0.1449,
+     "glass": 0.4603,
+     "metal": 0.5462,
+     "paper": 0.5467,
+     "plastic": 0.5145,
+     "trash": 0.0811
+    }
+   },
+   "pseudo": {
+    "C": 0.0001,
+    "val_acc": 0.8848,
+    "accuracy": 0.4052,
+    "macro_f1": 0.3769,
+    "per_class_recall": {
+     "cardboard": 0.4493,
+     "glass": 0.254,
+     "metal": 0.6555,
+     "paper": 0.4,
+     "plastic": 0.3913,
+     "trash": 0.1216
+    },
+    "n_pseudo": 600
+   },
+   "target_zscore_pseudo": {
+    "C": 0.0001,
+    "val_acc": 0.8901,
+    "accuracy": 0.3903,
+    "macro_f1": 0.3547,
+    "per_class_recall": {
+     "cardboard": 0.2899,
+     "glass": 0.254,
+     "metal": 0.5378,
+     "paper": 0.44,
+     "plastic": 0.5,
+     "trash": 0.1081
+    },
+    "n_pseudo": 600
+   },
+   "coral_pseudo": {
+    "C": 0.001,
+    "val_acc": 0.8115,
+    "accuracy": 0.3271,
+    "macro_f1": 0.2981,
+    "per_class_recall": {
+     "cardboard": 0.2464,
+     "glass": 0.3651,
+     "metal": 0.4034,
+     "paper": 0.4133,
+     "plastic": 0.3768,
+     "trash": 0.0676
+    },
+    "n_pseudo": 584
+   }
+  }
+ },
+ "realwaste->trashnet": {
+  "src": "realwaste",
+  "tgt": "trashnet",
+  "n_train_src": 2509,
+  "n_train_tgt": 1765,
+  "n_test_tgt": 380,
+  "n_val_src": 540,
+  "pca": 256,
+  "mmd_pca_k": 128,
+  "mmd_feat_k": 512,
+  "pseudo_n": 100,
+  "pseudo_thr": 0.5,
+  "pseudo_rounds": 1,
+  "methods": {
+   "baseline": {
+    "C": 0.0001,
+    "val_acc": 0.8722,
+    "accuracy": 0.2868,
+    "macro_f1": 0.2273,
+    "per_class_recall": {
+     "cardboard": 0.5902,
+     "glass": 0.3333,
+     "metal": 0.1613,
+     "paper": 0.3933,
+     "plastic": 0.0417,
+     "trash": 0.0
+    }
+   },
+   "target_zscore": {
+    "C": 0.0001,
+    "val_acc": 0.8722,
+    "accuracy": 0.4395,
+    "macro_f1": 0.4106,
+    "per_class_recall": {
+     "cardboard": 0.2295,
+     "glass": 0.48,
+     "metal": 0.629,
+     "paper": 0.4045,
+     "plastic": 0.5139,
+     "trash": 0.2381
+    }
+   },
+   "pca": {
+    "C": 0.01,
+    "val_acc": 0.8056,
+    "accuracy": 0.4289,
+    "macro_f1": 0.4025,
+    "per_class_recall": {
+     "cardboard": 0.3607,
+     "glass": 0.3867,
+     "metal": 0.6452,
+     "paper": 0.4157,
+     "plastic": 0.4167,
+     "trash": 0.2381
+    }
+   },
+   "coral": {
+    "C": 0.01,
+    "val_acc": 0.787,
+    "accuracy": 0.3684,
+    "macro_f1": 0.3404,
+    "per_class_recall": {
+     "cardboard": 0.2787,
+     "glass": 0.2,
+     "metal": 0.5645,
+     "paper": 0.3371,
+     "plastic": 0.5278,
+     "trash": 0.2381
+    }
+   },
+   "mmd_pca": {
+    "C": 0.0001,
+    "val_acc": 0.5148,
+    "accuracy": 0.1289,
+    "macro_f1": 0.1156,
+    "per_class_recall": {
+     "cardboard": 0.082,
+     "glass": 0.08,
+     "metal": 0.129,
+     "paper": 0.0674,
+     "plastic": 0.3056,
+     "trash": 0.0952
+    }
+   },
+   "mmd_feat": {
+    "C": 0.01,
+    "val_acc": 0.763,
+    "accuracy": 0.4289,
+    "macro_f1": 0.3924,
+    "per_class_recall": {
+     "cardboard": 0.2623,
+     "glass": 0.32,
+     "metal": 0.6774,
+     "paper": 0.382,
+     "plastic": 0.6111,
+     "trash": 0.1429
+    }
+   },
+   "pseudo": {
+    "C": 0.0001,
+    "val_acc": 0.8741,
+    "accuracy": 0.3447,
+    "macro_f1": 0.2881,
+    "per_class_recall": {
+     "cardboard": 0.3607,
+     "glass": 0.52,
+     "metal": 0.3548,
+     "paper": 0.4607,
+     "plastic": 0.0972,
+     "trash": 0.0
+    },
+    "n_pseudo": 425
+   },
+   "target_zscore_pseudo": {
+    "C": 0.0001,
+    "val_acc": 0.8722,
+    "accuracy": 0.4553,
+    "macro_f1": 0.4249,
+    "per_class_recall": {
+     "cardboard": 0.2295,
+     "glass": 0.5067,
+     "metal": 0.629,
+     "paper": 0.5056,
+     "plastic": 0.4444,
+     "trash": 0.2381
+    },
+    "n_pseudo": 600
+   },
+   "coral_pseudo": {
+    "C": 0.01,
+    "val_acc": 0.7815,
+    "accuracy": 0.3789,
+    "macro_f1": 0.3535,
+    "per_class_recall": {
+     "cardboard": 0.2951,
+     "glass": 0.2133,
+     "metal": 0.5645,
+     "paper": 0.3483,
+     "plastic": 0.5278,
+     "trash": 0.2857
+    },
+    "n_pseudo": 596
+   }
+  }
+ }
+}

@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Raw data and large intermediates (not redistributed)
+data/trashnet/
+data/external/
+data/merged/
+data/*.npy
+data/*.zip
+data/*.xls
+masks/
+output/
+models/models--*
+
+# Models not included to keep the repository small
+models/*.pt
+!models/finetune2.pt
+models/*.onnx
+!models/mobilenetv2_feat.onnx

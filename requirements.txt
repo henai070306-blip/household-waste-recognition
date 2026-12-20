@@ -1,0 +1,13 @@
+# Tested on Windows 11, Python 3.14.4, CPU only.
+# Install PyTorch CPU wheels from the official index:
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+numpy==2.5.3
+scipy==1.18.1
+Pillow==12.2.0
+matplotlib==3.11.1
+opencv-python-headless==5.1.0.95
+onnxruntime==1.32.0
+torch==2.15.0+cpu
+torchvision==0.29.2+cpu
+python-docx==1.2.0

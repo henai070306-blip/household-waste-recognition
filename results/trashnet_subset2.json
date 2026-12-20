@@ -1,0 +1,212 @@
+{
+ "mobilenetv2_onnx": {
+  "trashnet": {
+   "n": 380,
+   "accuracy": 0.8474,
+   "macro_f1": 0.8271,
+   "per_class_recall": {
+    "cardboard": 0.918,
+    "glass": 0.84,
+    "metal": 0.8548,
+    "paper": 0.9101,
+    "plastic": 0.7639,
+    "trash": 0.6667
+   }
+  },
+  "realwaste": {
+   "n": 538,
+   "accuracy": 0.8364,
+   "macro_f1": 0.84,
+   "per_class_recall": {
+    "cardboard": 0.7971,
+    "glass": 0.873,
+    "metal": 0.8992,
+    "paper": 0.84,
+    "plastic": 0.8116,
+    "trash": 0.7838
+   }
+  },
+  "overall": {
+   "n": 918,
+   "accuracy": 0.841,
+   "macro_f1": 0.8406,
+   "per_class_recall": {
+    "cardboard": 0.8538,
+    "glass": 0.8551,
+    "metal": 0.884,
+    "paper": 0.878,
+    "plastic": 0.7952,
+    "trash": 0.7579
+   }
+  }
+ },
+ "mobilenetv2_torch": {
+  "trashnet": {
+   "n": 380,
+   "accuracy": 0.8658,
+   "macro_f1": 0.8481,
+   "per_class_recall": {
+    "cardboard": 0.9508,
+    "glass": 0.84,
+    "metal": 0.871,
+    "paper": 0.8876,
+    "plastic": 0.8333,
+    "trash": 0.7143
+   }
+  },
+  "realwaste": {
+   "n": 538,
+   "accuracy": 0.855,
+   "macro_f1": 0.8494,
+   "per_class_recall": {
+    "cardboard": 0.7826,
+    "glass": 0.8413,
+    "metal": 0.9328,
+    "paper": 0.8667,
+    "plastic": 0.8551,
+    "trash": 0.7973
+   }
+  },
+  "overall": {
+   "n": 918,
+   "accuracy": 0.8595,
+   "macro_f1": 0.8544,
+   "per_class_recall": {
+    "cardboard": 0.8615,
+    "glass": 0.8406,
+    "metal": 0.9116,
+    "paper": 0.878,
+    "plastic": 0.8476,
+    "trash": 0.7789
+   }
+  }
+ },
+ "resnet18": {
+  "trashnet": {
+   "n": 380,
+   "accuracy": 0.8158,
+   "macro_f1": 0.7714,
+   "per_class_recall": {
+    "cardboard": 0.9016,
+    "glass": 0.7733,
+    "metal": 0.8065,
+    "paper": 0.9326,
+    "plastic": 0.7639,
+    "trash": 0.4286
+   }
+  },
+  "realwaste": {
+   "n": 538,
+   "accuracy": 0.8234,
+   "macro_f1": 0.8179,
+   "per_class_recall": {
+    "cardboard": 0.7536,
+    "glass": 0.7778,
+    "metal": 0.8824,
+    "paper": 0.8267,
+    "plastic": 0.8188,
+    "trash": 0.8378
+   }
+  },
+  "overall": {
+   "n": 918,
+   "accuracy": 0.8203,
+   "macro_f1": 0.815,
+   "per_class_recall": {
+    "cardboard": 0.8231,
+    "glass": 0.7754,
+    "metal": 0.8564,
+    "paper": 0.8841,
+    "plastic": 0.8,
+    "trash": 0.7474
+   }
+  }
+ },
+ "efficientnet_b0": {
+  "trashnet": {
+   "n": 380,
+   "accuracy": 0.8605,
+   "macro_f1": 0.8213,
+   "per_class_recall": {
+    "cardboard": 0.9344,
+    "glass": 0.8933,
+    "metal": 0.8871,
+    "paper": 0.8989,
+    "plastic": 0.8056,
+    "trash": 0.4762
+   }
+  },
+  "realwaste": {
+   "n": 538,
+   "accuracy": 0.868,
+   "macro_f1": 0.8692,
+   "per_class_recall": {
+    "cardboard": 0.7826,
+    "glass": 0.9048,
+    "metal": 0.9076,
+    "paper": 0.88,
+    "plastic": 0.8551,
+    "trash": 0.8649
+   }
+  },
+  "overall": {
+   "n": 918,
+   "accuracy": 0.8649,
+   "macro_f1": 0.8625,
+   "per_class_recall": {
+    "cardboard": 0.8538,
+    "glass": 0.8986,
+    "metal": 0.9006,
+    "paper": 0.8902,
+    "plastic": 0.8381,
+    "trash": 0.7789
+   }
+  }
+ },
+ "finetune": {
+  "trashnet": {
+   "n": 380,
+   "accuracy": 0.9368,
+   "macro_f1": 0.9282,
+   "per_class_recall": {
+    "cardboard": 0.9672,
+    "glass": 0.9067,
+    "metal": 0.9677,
+    "paper": 0.9438,
+    "plastic": 0.9167,
+    "trash": 0.9048
+   }
+  },
+  "realwaste": {
+   "n": 538,
+   "accuracy": 0.9219,
+   "macro_f1": 0.9221,
+   "per_class_recall": {
+    "cardboard": 0.913,
+    "glass": 0.9365,
+    "metal": 0.9916,
+    "paper": 0.9467,
+    "plastic": 0.8986,
+    "trash": 0.8243
+   }
+  },
+  "overall": {
+   "n": 918,
+   "accuracy": 0.9281,
+   "macro_f1": 0.9247,
+   "per_class_recall": {
+    "cardboard": 0.9385,
+    "glass": 0.9203,
+    "metal": 0.9834,
+    "paper": 0.9451,
+    "plastic": 0.9048,
+    "trash": 0.8421
+   }
+  }
+ },
+ "protocol": {
+  "test_set": "fixed 918-image test set (TrashNet 380 + RealWaste 538)",
+  "training": "merged dataset (TrashNet + RealWaste); not TrashNet-only training",
+  "note": "The TrashNet subset is evaluated with models trained on both sources; it is not comparable to TrashNet-only training results."
+ }
+}

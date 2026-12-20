@@ -1,0 +1,82 @@
+{
+ "ours": {
+  "n_test": 918,
+  "n_test_cluster_images": 19,
+  "n_test_clusters": 6,
+  "test_cluster_sizes": [
+   8,
+   3,
+   2,
+   2,
+   2,
+   2
+  ],
+  "n_clusters_split_train_test": 0,
+  "split_cluster_sizes": []
+ },
+ "class_cluster": {
+  "n_test": 918,
+  "n_test_cluster_images": 1,
+  "n_test_clusters": 1,
+  "test_cluster_sizes": [
+   1
+  ],
+  "n_clusters_split_train_test": 0,
+  "split_cluster_sizes": []
+ },
+ "class_random": {
+  "n_test": 918,
+  "n_test_cluster_images": 11,
+  "n_test_clusters": 11,
+  "test_cluster_sizes": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "n_clusters_split_train_test": 10,
+  "split_cluster_sizes": [
+   10,
+   10,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ]
+ },
+ "domain_random": {
+  "n_test": 918,
+  "n_test_cluster_images": 10,
+  "n_test_clusters": 9,
+  "test_cluster_sizes": [
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "n_clusters_split_train_test": 5,
+  "split_cluster_sizes": [
+   10,
+   2,
+   2,
+   2,
+   2
+  ]
+ }
+}

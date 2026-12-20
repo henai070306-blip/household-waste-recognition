@@ -1,0 +1,38 @@
+[
+ {
+  "backbone": "MobileNetV2",
+  "dim": 1280,
+  "alone": {
+   "test_accuracy": 0.793,
+   "test_macro_f1": 0.7904
+  },
+  "fused": {
+   "test_accuracy": 0.841,
+   "test_macro_f1": 0.8406
+  }
+ },
+ {
+  "backbone": "ResNet18",
+  "dim": 512,
+  "alone": {
+   "test_accuracy": 0.7397,
+   "test_macro_f1": 0.7303
+  },
+  "fused": {
+   "test_accuracy": 0.793,
+   "test_macro_f1": 0.7907
+  }
+ },
+ {
+  "backbone": "EfficientNet-B0",
+  "dim": 1280,
+  "alone": {
+   "test_accuracy": 0.8312,
+   "test_macro_f1": 0.8239
+  },
+  "fused": {
+   "test_accuracy": 0.8649,
+   "test_macro_f1": 0.863
+  }
+ }
+]

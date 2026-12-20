@@ -1,0 +1,143 @@
+{
+ "n_test": 918,
+ "frozen_fused_softmax": {
+  "accuracy": 0.840958605664488
+ },
+ "finetune_tta4": {
+  "accuracy": 0.9281045751633987
+ },
+ "finetune_single": {
+  "accuracy": 0.9172113289760349
+ },
+ "mcnemar": [
+  {
+   "a": "finetune_tta4",
+   "b": "frozen_fused_softmax",
+   "a_only_correct": 105,
+   "b_only_correct": 25,
+   "p_value": 7.380343677887176e-13
+  },
+  {
+   "a": "finetune_tta4",
+   "b": "finetune_single",
+   "a_only_correct": 17,
+   "b_only_correct": 7,
+   "p_value": 0.06391465663909912
+  }
+ ],
+ "bootstrap_ft": {
+  "accuracy": 0.9281045751633987,
+  "ci95": [
+   0.9106753812636166,
+   0.9444444444444444
+  ]
+ },
+ "bootstrap_frozen": {
+  "accuracy": 0.840958605664488,
+  "ci95": [
+   0.8169934640522876,
+   0.8638344226579521
+  ]
+ },
+ "paired_bootstrap_diff": {
+  "mean": 0.08703676470588234,
+  "ci95": [
+   0.06318082788671031,
+   0.11002178649237482
+  ]
+ },
+ "ft_top_errors": [
+  {
+   "count": 11,
+   "true": "plastic",
+   "pred": "metal"
+  },
+  {
+   "count": 7,
+   "true": "paper",
+   "pred": "cardboard"
+  },
+  {
+   "count": 6,
+   "true": "trash",
+   "pred": "plastic"
+  },
+  {
+   "count": 6,
+   "true": "plastic",
+   "pred": "trash"
+  },
+  {
+   "count": 5,
+   "true": "glass",
+   "pred": "plastic"
+  },
+  {
+   "count": 4,
+   "true": "trash",
+   "pred": "paper"
+  },
+  {
+   "count": 4,
+   "true": "trash",
+   "pred": "metal"
+  },
+  {
+   "count": 4,
+   "true": "glass",
+   "pred": "metal"
+  }
+ ],
+ "ft_confusion": [
+  [
+   122,
+   0,
+   1,
+   4,
+   3,
+   0
+  ],
+  [
+   1,
+   127,
+   4,
+   0,
+   5,
+   1
+  ],
+  [
+   0,
+   2,
+   178,
+   0,
+   1,
+   0
+  ],
+  [
+   7,
+   0,
+   0,
+   155,
+   0,
+   2
+  ],
+  [
+   0,
+   3,
+   11,
+   0,
+   190,
+   6
+  ],
+  [
+   1,
+   0,
+   4,
+   4,
+   6,
+   80
+  ]
+ ],
+ "n_errors_ft": 66,
+ "n_errors_frozen": 146
+}

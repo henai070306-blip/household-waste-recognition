@@ -1,0 +1,50 @@
+[
+ {
+  "backbone": "mobilenet_v2",
+  "dim": 1280,
+  "alone": {
+   "C": 0.001,
+   "val_acc": 0.8221258134490239,
+   "test_accuracy": 0.8235,
+   "test_macro_f1": 0.8163
+  },
+  "fused": {
+   "C": 0.001,
+   "val_acc": 0.8503253796095445,
+   "test_accuracy": 0.8595,
+   "test_macro_f1": 0.8544
+  }
+ },
+ {
+  "backbone": "resnet18",
+  "dim": 512,
+  "alone": {
+   "C": 0.01,
+   "val_acc": 0.7928416485900217,
+   "test_accuracy": 0.7865,
+   "test_macro_f1": 0.7783
+  },
+  "fused": {
+   "C": 0.01,
+   "val_acc": 0.8308026030368764,
+   "test_accuracy": 0.8203,
+   "test_macro_f1": 0.815
+  }
+ },
+ {
+  "backbone": "efficientnet_b0",
+  "dim": 1280,
+  "alone": {
+   "C": 0.01,
+   "val_acc": 0.8264642082429501,
+   "test_accuracy": 0.8442,
+   "test_macro_f1": 0.8383
+  },
+  "fused": {
+   "C": 0.1,
+   "val_acc": 0.8492407809110629,
+   "test_accuracy": 0.8649,
+   "test_macro_f1": 0.8625
+  }
+ }
+]

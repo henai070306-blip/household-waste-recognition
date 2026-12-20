@@ -1,0 +1,87 @@
+{
+  "n_total": 6114,
+  "n_corrupt": 0,
+  "corrupt": [],
+  "class_counts": {
+    "cardboard": 864,
+    "glass": 921,
+    "metal": 1200,
+    "paper": 1094,
+    "plastic": 1403,
+    "trash": 632
+  },
+  "domain_counts": {
+    "trashnet": 2527,
+    "realwaste": 3587
+  },
+  "class_domain": {
+    "cardboard|trashnet": 403,
+    "glass|trashnet": 501,
+    "metal|trashnet": 410,
+    "paper|trashnet": 594,
+    "plastic|trashnet": 482,
+    "trash|trashnet": 137,
+    "cardboard|realwaste": 461,
+    "glass|realwaste": 420,
+    "metal|realwaste": 790,
+    "trash|realwaste": 495,
+    "paper|realwaste": 500,
+    "plastic|realwaste": 921
+  },
+  "near_dup_groups": 34,
+  "near_dup_images": 94,
+  "cross_class_dup_groups": 4,
+  "cross_domain_dup_groups": 1,
+  "dup_threshold_hamming": 6,
+  "split_sizes": {
+    "train": 4274,
+    "val": 922,
+    "test": 918
+  },
+  "split_by_cell": {
+    "train": {
+      "cardboard|trashnet": 281,
+      "cardboard|realwaste": 322,
+      "glass|trashnet": 350,
+      "glass|realwaste": 294,
+      "metal|trashnet": 286,
+      "metal|realwaste": 552,
+      "paper|trashnet": 416,
+      "paper|realwaste": 350,
+      "plastic|trashnet": 337,
+      "plastic|realwaste": 645,
+      "trash|trashnet": 95,
+      "trash|realwaste": 346
+    },
+    "val": {
+      "cardboard|trashnet": 61,
+      "cardboard|realwaste": 70,
+      "glass|trashnet": 76,
+      "glass|realwaste": 63,
+      "metal|trashnet": 62,
+      "metal|realwaste": 119,
+      "paper|trashnet": 89,
+      "paper|realwaste": 75,
+      "plastic|trashnet": 73,
+      "plastic|realwaste": 138,
+      "trash|trashnet": 21,
+      "trash|realwaste": 75
+    },
+    "test": {
+      "cardboard|trashnet": 61,
+      "cardboard|realwaste": 69,
+      "glass|trashnet": 75,
+      "glass|realwaste": 63,
+      "metal|trashnet": 62,
+      "metal|realwaste": 119,
+      "paper|trashnet": 89,
+      "paper|realwaste": 75,
+      "plastic|trashnet": 72,
+      "plastic|realwaste": 138,
+      "trash|trashnet": 21,
+      "trash|realwaste": 74
+    }
+  },
+  "total_bytes": 520375006,
+  "dup_mad_threshold": 10.0
+}

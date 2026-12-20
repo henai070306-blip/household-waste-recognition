@@ -1,0 +1,206 @@
+{
+ "protocol": {
+  "cpu": "Intel Core i5-13420H",
+  "threads": 8,
+  "input": "224x224 RGB",
+  "batch_size": 1,
+  "warmup": 5,
+  "repeat_deep": 30,
+  "repeat_pipeline": 10,
+  "image": "cardboard/cardboard104.jpg",
+  "seed": 1000,
+  "note": "Latency in ms per image; median is the headline value."
+ },
+ "deep": {
+  "mobilenetv2_onnx_single": {
+   "mean": 5.173596667009406,
+   "median": 3.12359999952605,
+   "std": 4.129735337698783,
+   "n": 30
+  },
+  "mobilenetv2_onnx_tta4": {
+   "mean": 14.32675333150352,
+   "median": 12.177499993413221,
+   "std": 5.655645839492696,
+   "n": 30
+  },
+  "mobilenetv2_torch_single": {
+   "mean": 22.507093333115336,
+   "median": 18.884450000768993,
+   "std": 8.752887847234488,
+   "n": 30
+  },
+  "mobilenetv2_torch_tta4": {
+   "mean": 43.58859666681383,
+   "median": 42.06494999380084,
+   "std": 6.2710117146208235,
+   "n": 30
+  },
+  "resnet18_single": {
+   "mean": 27.552153330664925,
+   "median": 24.73370000370778,
+   "std": 7.062502297747912,
+   "n": 30
+  },
+  "resnet18_tta4": {
+   "mean": 91.6652000004736,
+   "median": 87.66014999855543,
+   "std": 14.644318863418922,
+   "n": 30
+  },
+  "efficientnet_b0_single": {
+   "mean": 33.00308666706163,
+   "median": 32.72480000305222,
+   "std": 9.467655254787072,
+   "n": 30
+  },
+  "efficientnet_b0_tta4": {
+   "mean": 75.0146533328613,
+   "median": 73.3393999908003,
+   "std": 15.431819248808134,
+   "n": 30
+  },
+  "finetune_single": {
+   "mean": 17.995550000826672,
+   "median": 16.960850000032224,
+   "std": 3.868037765056175,
+   "n": 30
+  },
+  "finetune_tta4": {
+   "mean": 45.0768533332545,
+   "median": 41.113650004263036,
+   "std": 10.129464317888978,
+   "n": 30
+  }
+ },
+ "components": {
+  "preprocess_frozen_4views": {
+   "mean": 4.088904997479403,
+   "median": 4.0687000000616536,
+   "std": 0.2079335878653964,
+   "n": 20
+  },
+  "preprocess_finetune_4views": {
+   "mean": 4.3558049997955095,
+   "median": 4.4280000001890585,
+   "std": 0.5993042847680172,
+   "n": 20
+  },
+  "hand_single": {
+   "mean": 18.72494999843184,
+   "median": 17.592800002603326,
+   "std": 4.289731446619678,
+   "n": 20
+  },
+  "hand_tta4": {
+   "mean": 72.31453000276815,
+   "median": 74.4073500027298,
+   "std": 16.225533615679726,
+   "n": 10
+  }
+ },
+ "pipelines": {
+  "mobilenetv2_onnx": {
+   "single": {
+    "mean": 27.3348899994744,
+    "median": 26.881249992584344,
+    "std": 5.5511559381597095,
+    "n": 10
+   },
+   "tta4": {
+    "mean": 102.12675999937346,
+    "median": 100.05685000214726,
+    "std": 10.591816250556683,
+    "n": 10
+   }
+  },
+  "mobilenetv2_torch": {
+   "single": {
+    "mean": 43.12673999957042,
+    "median": 41.298050004115794,
+    "std": 5.036025345080203,
+    "n": 10
+   },
+   "tta4": {
+    "mean": 156.61057000106666,
+    "median": 153.12565000203904,
+    "std": 14.4478085824221,
+    "n": 10
+   }
+  },
+  "resnet18": {
+   "single": {
+    "mean": 57.787319998897146,
+    "median": 56.867849998525344,
+    "std": 12.885990216245913,
+    "n": 10
+   },
+   "tta4": {
+    "mean": 181.48672000243096,
+    "median": 182.06775000726338,
+    "std": 14.4347453052498,
+    "n": 10
+   }
+  },
+  "efficientnet_b0": {
+   "single": {
+    "mean": 63.866770002641715,
+    "median": 65.27619999542367,
+    "std": 13.325412809995099,
+    "n": 10
+   },
+   "tta4": {
+    "mean": 177.54266999982065,
+    "median": 185.2470000012545,
+    "std": 26.766832361953455,
+    "n": 10
+   }
+  },
+  "finetune": {
+   "single": {
+    "mean": 28.391679999185726,
+    "median": 25.738849995832425,
+    "std": 4.8738619612712535,
+    "n": 10
+   },
+   "tta4": {
+    "mean": 61.38935000053607,
+    "median": 59.00225000368664,
+    "std": 11.60797562890845,
+    "n": 10
+   }
+  }
+ },
+ "resources": {
+  "mobilenetv2_onnx": {
+   "params": 3524366,
+   "size_mb": 14.081,
+   "note": "ONNX file includes the unused 1001-class head; 1280-D pooled feature is used."
+  },
+  "mobilenetv2_torch": {
+   "params": 2243366,
+   "size_mb": 8.973,
+   "note": "Feature extractor (classifier removed) + linear softmax head."
+  },
+  "resnet18": {
+   "params": 11191398,
+   "size_mb": 44.766,
+   "note": "Feature extractor (fc removed) + linear softmax head."
+  },
+  "efficientnet_b0": {
+   "params": 4027042,
+   "size_mb": 16.108,
+   "note": "Feature extractor (classifier removed) + linear softmax head."
+  },
+  "finetune": {
+   "params": 2231558,
+   "size_mb": 8.926,
+   "note": "MobileNetV2 with a 6-class linear head."
+  }
+ },
+ "softmax": {
+  "fused_3248": 19494,
+  "fused_2480": 14886
+ },
+ "handcrafted_dim": 1968
+}

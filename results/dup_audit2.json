@@ -1,0 +1,28 @@
+{
+ "criterion": "dHash Hamming <= 6, transitive closure (no pixel check)",
+ "threshold": 6,
+ "n_candidate_pairs": 1661,
+ "n_groups": 80,
+ "n_images": 563,
+ "largest": {
+  "n": 371,
+  "classes": {
+   "cardboard": 64,
+   "glass": 88,
+   "metal": 43,
+   "paper": 71,
+   "plastic": 88,
+   "trash": 17
+  },
+  "splits": {
+   "train": 241,
+   "val": 65,
+   "test": 65
+  }
+ },
+ "strict": {
+  "criterion": "dHash Hamming <= 6 and 64x64 grey MAD <= 10 (tools/rededup.py)",
+  "n_groups": 34,
+  "n_images": 94
+ }
+}
